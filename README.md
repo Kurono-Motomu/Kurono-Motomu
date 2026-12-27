@@ -87,45 +87,41 @@
 
 <table>
   <tr>
-    <td width="240">
+    <td width="160">
       <a href="https://www.youtube.com/watch?v=6bnaBnd4kyU">
-        <img src="https://i.ytimg.com/vi/6bnaBnd4kyU/maxresdefault.jpg" width="240" alt="#あくあ色ぱれっと | Minato Aqua" />
+        <img src="https://i.ytimg.com/vi/6bnaBnd4kyU/maxresdefault.jpg" width="160" alt="#あくあ色ぱれっと | Minato Aqua" />
       </a>
     </td>
-    <td valign="middle">
+    <td width="30%" valign="middle">
       <a href="https://www.youtube.com/watch?v=6bnaBnd4kyU"><b>#あくあ色ぱれっと</b></a><br>
       <sub>Minato Aqua · Hololive</sub>
     </td>
-  </tr>
-  <tr>
-    <td width="240">
+    <td width="160">
       <a href="https://www.youtube.com/watch?v=0-EFML-ZJOg">
-        <img src="https://i.ytimg.com/vi/0-EFML-ZJOg/maxresdefault.jpg" width="240" alt="Maria-n : Call my name, Again | NIKKE OST" />
+        <img src="https://i.ytimg.com/vi/0-EFML-ZJOg/maxresdefault.jpg" width="160" alt="Maria-n : Call my name, Again | NIKKE OST" />
       </a>
     </td>
-    <td valign="middle">
+    <td width="30%" valign="middle">
       <a href="https://www.youtube.com/watch?v=0-EFML-ZJOg"><b>Maria-n : Call my name, Again</b></a><br>
       <sub>GODDESS OF VICTORY: NIKKE OST</sub>
     </td>
   </tr>
   <tr>
-    <td width="240">
+    <td width="160">
       <a href="https://www.youtube.com/watch?v=a51VH9BYzZA">
-        <img src="https://i.ytimg.com/vi/a51VH9BYzZA/maxresdefault.jpg" width="240" alt="Stellar Stellar | Hoshimachi Suisei" />
+        <img src="https://i.ytimg.com/vi/a51VH9BYzZA/maxresdefault.jpg" width="160" alt="Stellar Stellar | Hoshimachi Suisei" />
       </a>
     </td>
-    <td valign="middle">
+    <td width="30%" valign="middle">
       <a href="https://www.youtube.com/watch?v=a51VH9BYzZA"><b>Stellar Stellar</b></a><br>
       <sub>星街すいせい (Hoshimachi Suisei) · Hololive</sub>
     </td>
-  </tr>
-  <tr>
-    <td width="240">
+    <td width="160">
       <a href="https://www.youtube.com/watch?v=oxZeLM9rx7s">
-        <img src="https://i.ytimg.com/vi/oxZeLM9rx7s/maxresdefault.jpg" width="240" alt="My Dearest | Otonose Kanade (cover)" />
+        <img src="https://i.ytimg.com/vi/oxZeLM9rx7s/maxresdefault.jpg" width="160" alt="My Dearest | Otonose Kanade (cover)" />
       </a>
     </td>
-    <td valign="middle">
+    <td width="30%" valign="middle">
       <a href="https://www.youtube.com/watch?v=oxZeLM9rx7s"><b>「My Dearest」 (Cover)</b></a><br>
       <sub>音乃瀬奏 (Otonose Kanade) · Hololive DEV_IS</sub>
     </td>
