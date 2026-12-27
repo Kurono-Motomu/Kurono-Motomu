@@ -108,6 +108,28 @@
       <sub>GODDESS OF VICTORY: NIKKE OST</sub>
     </td>
   </tr>
+  <tr>
+    <td width="240">
+      <a href="https://www.youtube.com/watch?v=a51VH9BYzZA">
+        <img src="https://i.ytimg.com/vi/a51VH9BYzZA/maxresdefault.jpg" width="240" alt="Stellar Stellar | Hoshimachi Suisei" />
+      </a>
+    </td>
+    <td valign="middle">
+      <a href="https://www.youtube.com/watch?v=a51VH9BYzZA"><b>Stellar Stellar</b></a><br>
+      <sub>星街すいせい (Hoshimachi Suisei) · Hololive</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="240">
+      <a href="https://www.youtube.com/watch?v=oxZeLM9rx7s">
+        <img src="https://i.ytimg.com/vi/oxZeLM9rx7s/maxresdefault.jpg" width="240" alt="My Dearest | Otonose Kanade (cover)" />
+      </a>
+    </td>
+    <td valign="middle">
+      <a href="https://www.youtube.com/watch?v=oxZeLM9rx7s"><b>「My Dearest」 (Cover)</b></a><br>
+      <sub>音乃瀬奏 (Otonose Kanade) · Hololive DEV_IS</sub>
+    </td>
+  </tr>
 </table>
 
 ## GitHub stats

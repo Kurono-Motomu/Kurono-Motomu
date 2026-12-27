@@ -1,20 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="72" viewBox="0 0 640 72" role="img" aria-label="Kurono-Motomu">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="80" viewBox="0 0 640 80" role="img" aria-label="Kurono-Motomu">
   <style>
     @keyframes blink {
       0%, 49% { opacity: 1; }
       50%, 100% { opacity: 0; }
     }
     .cursor {
-      animation: blink 1.1s step-end infinite;
+      animation: blink 1s step-end infinite;
     }
   </style>
-  <rect x="0.5" y="0.5" width="639" height="71" rx="10" fill="#0D0D0F" stroke="#27272A" />
-  <circle cx="22" cy="18" r="3.5" fill="#3F3F46" />
-  <circle cx="35" cy="18" r="3.5" fill="#52525B" />
-  <circle cx="48" cy="18" r="3.5" fill="#71717A" />
-  <line x1="1" y1="30" x2="639" y2="30" stroke="#27272A" />
-  <text x="618" y="21.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#71717A">MONOCHROME // PROFILE</text>
-  <text x="320" y="56" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="600" letter-spacing="1.5" fill="#FFFFFF">
-    &gt; KURONO MOTOMU<tspan class="cursor" fill="#A1A1AA">_</tspan>
-  </text>
+  <!-- Notched 8-bit monochrome frame -->
+  <g shape-rendering="crispEdges">
+    <path d="M 8 2 H 632 V 6 H 636 V 8 H 638 V 72 H 636 V 74 H 632 V 78 H 8 V 74 H 4 V 72 H 2 V 8 H 4 V 6 H 8 Z" fill="#0D0D0F" stroke="#E4E4E7" stroke-width="2" />
+    <rect x="6" y="6" width="628" height="68" fill="none" stroke="#27272A" stroke-width="2" />
+    <!-- Top bar -->
+    <rect x="8" y="8" width="624" height="22" fill="#141417" />
+    <rect x="8" y="30" width="624" height="2" fill="#27272A" />
+    <!-- Pixel square buttons -->
+    <rect x="18" y="16" width="6" height="6" fill="#52525B" />
+    <rect x="28" y="16" width="6" height="6" fill="#A1A1AA" />
+    <rect x="38" y="16" width="6" height="6" fill="#FFFFFF" />
+    <!-- Left 8-bit sparkle -->
+    <rect x="150" y="49" width="3" height="3" fill="#71717A" />
+    <rect x="147" y="52" width="9" height="3" fill="#FFFFFF" />
+    <rect x="150" y="55" width="3" height="3" fill="#71717A" />
+    <!-- Right 8-bit sparkle -->
+    <rect x="487" y="49" width="3" height="3" fill="#71717A" />
+    <rect x="484" y="52" width="9" height="3" fill="#FFFFFF" />
+    <rect x="487" y="55" width="3" height="3" fill="#71717A" />
+    <!-- Blinking pixel block cursor -->
+    <rect class="cursor" x="424" y="44" width="10" height="17" fill="#FFFFFF" />
+  </g>
+  <text x="56" y="23" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.5" fill="#A1A1AA">PLAYER 01</text>
+  <text x="622" y="23" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.2" fill="#71717A">8-BIT // MONOCHROME</text>
+  <text x="312" y="59" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="19" font-weight="700" letter-spacing="2.2" fill="#FFFFFF">&gt; KURONO MOTOMU</text>
 </svg>
