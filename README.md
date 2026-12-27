@@ -1,29 +1,69 @@
-<h1 align="center">Hi 👋, I'm A Developer from Thailand 🇹🇭</h1>
+<div align="center">
+  <img src="img/header.svg" alt="Kurono-Motomu" />
+  <br><br>
+  <img src="img/MinatoAquaAndCat.gif" width="280" alt="Minato Aqua and Cat" />
+  <p>
+    Frontend Developer from Thailand — focused on clean UI/UX, web performance, and practical AI tools.<br>
+    Building on Windows with WSL2 (Ubuntu) and preparing for a full Linux setup.
+  </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Kurono-Motomu&label=Profile%20Views&color=61dafb&style=flat" alt="Views" />
-</p>
+  <a href="https://github.com/Kurono-Motomu">
+    <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:Phumipat561101@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-18181B?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Kurono-Motomu&label=VIEWS&style=for-the-badge&color=18181B" alt="Profile views" />
+</div>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=61DAFB&center=true&vCenter=true&width=550&lines=Crafting+responsive+%26+modern+web;Frontend+Development+%26+Clean+Code;Always+learning+new+technologies" alt="Typing SVG" width="600"/>
-</p>
+## About me
 
----
+```zsh
+┌─[motomu@wsl2-ubuntu] - [~]
+└─>[$] neofetch
 
-### 💫 About Me
+        ____________________________         motomu@Kurono-Motomu
+       /__________________________/|         --------------------
+      |   MOTOMU // DEV WORKSPACE | |        OS:        Windows + WSL2 (Ubuntu)
+      |   ┌────────────────────┐  | |        Next OS:   Linux (Migrating soon)
+      |   │   KURONO MOTOMU    │  | |        Editors:   Antigravity IDE, VS Code, Cursor
+      |   │      [  KM  ]      │  | |        Terminal:  GitHub Profile
+      |   └────────────────────┘  | |        Focus:     Frontend, Web Performance & UI/UX
+      |___________________________|/         Stack:     TS, JS, React, Next.js, Python
+             |   |   |                       Location:  Thailand
+             |___|___|
+```
 
-- 🔭 ปัจจุบันกำลังมุ่งเน้นพัฒนาด้าน **Frontend Development & Web Performance**
-- 🌱 กำลังฝึกฝนและศึกษาการใช้งาน Framework สมัยใหม่ควบคู่ไปกับ UI/UX Design
+## Projects
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Kurono-Motomu/web-calculator"><b>web-calculator</b></a><br>
+      <sub>Kurono-Motomu · <a href="https://kurono-motomu.github.io/web-calculator/">Live Demo</a></sub><br><br>
+      A clean, responsive web calculator built with React and Vite, deployed directly on GitHub Pages.
+      <br><br>
+      <img src="https://img.shields.io/github/stars/Kurono-Motomu/web-calculator?style=flat-square&color=18181B&labelColor=27272A&logo=github&label=stars" alt="GitHub stars" />
+      <img src="https://img.shields.io/github/languages/top/Kurono-Motomu/web-calculator?style=flat-square&color=18181B&labelColor=27272A" alt="Main language" />
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Kurono-Motomu/parallel-lingo"><b>parallel-lingo</b></a><br>
+      <sub>Kurono-Motomu</sub><br><br>
+      AI Translator &amp; Language Learner desktop app built with Python, CustomTkinter, and Gemini API — supports translating text and screenshots across Thai, English, Japanese, and Chinese.
+      <br><br>
+      <img src="https://img.shields.io/github/stars/Kurono-Motomu/parallel-lingo?style=flat-square&color=18181B&labelColor=27272A&logo=github&label=stars" alt="GitHub stars" />
+      <img src="https://img.shields.io/github/languages/top/Kurono-Motomu/parallel-lingo?style=flat-square&color=18181B&labelColor=27272A" alt="Main language" />
+    </td>
+  </tr>
+</table>
 
-### 🛠️ Languages & Tools
+## Stack
 
 **Frontend & Languages**
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap" alt="Frontend & Languages" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap&theme=dark" alt="HTML, CSS, JS, TS, React, Next.js, Tailwind, Bootstrap" />
   </a>
 </p>
 
@@ -31,7 +71,7 @@
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,php,python,cpp,cs,java,mysql" alt="Backend & System" />
+    <img src="https://skillicons.dev/icons?i=nodejs,php,python,cpp,cs,java,mysql&theme=dark" alt="Node.js, PHP, Python, C++, C#, Java, MySQL" />
   </a>
 </p>
 
@@ -39,39 +79,58 @@
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,figma,ai,ps,matlab" alt="Tools & Design" />
+    <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,figma,ai,ps,matlab&theme=dark" alt="Git, GitHub, VS Code, Linux, Figma, Illustrator, Photoshop, MATLAB" />
   </a>
 </p>
 
----
+## On repeat
 
-### 🐍 Contribution Snake
+<table>
+  <tr>
+    <td width="240">
+      <a href="https://www.youtube.com/watch?v=6bnaBnd4kyU">
+        <img src="https://i.ytimg.com/vi/6bnaBnd4kyU/maxresdefault.jpg" width="240" alt="#あくあ色ぱれっと | Minato Aqua" />
+      </a>
+    </td>
+    <td valign="middle">
+      <a href="https://www.youtube.com/watch?v=6bnaBnd4kyU"><b>#あくあ色ぱれっと</b></a><br>
+      <sub>Minato Aqua · Hololive</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="240">
+      <a href="https://www.youtube.com/watch?v=0-EFML-ZJOg">
+        <img src="https://i.ytimg.com/vi/0-EFML-ZJOg/maxresdefault.jpg" width="240" alt="Maria-n : Call my name, Again | NIKKE OST" />
+      </a>
+    </td>
+    <td valign="middle">
+      <a href="https://www.youtube.com/watch?v=0-EFML-ZJOg"><b>Maria-n : Call my name, Again</b></a><br>
+      <sub>GODDESS OF VICTORY: NIKKE OST</sub>
+    </td>
+  </tr>
+</table>
 
+## GitHub stats
+
+<!-- Drawn by scripts/update_github_cards.py and published to the cards branch daily by .github/workflows/update-cards.yml -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kurono-Motomu/Kurono-Motomu/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kurono-Motomu/Kurono-Motomu/output/github-contribution-grid-snake.svg">
-    <img alt="github-snake" src="https://raw.githubusercontent.com/Kurono-Motomu/Kurono-Motomu/output/github-contribution-grid-snake.svg" width="100%">
-  </picture>
+  <img
+    width="100%"
+    alt="Contributions over the last 52 weeks, totals and streaks"
+    src="https://raw.githubusercontent.com/Kurono-Motomu/Kurono-Motomu/cards/github-profile.svg"
+  />
+  <img
+    width="49%"
+    alt="Top languages by public repository"
+    src="https://raw.githubusercontent.com/Kurono-Motomu/Kurono-Motomu/cards/github-langs-repo.svg"
+  />
+  <img
+    width="49%"
+    alt="Top languages by code size"
+    src="https://raw.githubusercontent.com/Kurono-Motomu/Kurono-Motomu/cards/github-langs-bytes.svg"
+  />
 </p>
 
----
-
-### 📊 GitHub Streak
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Kurono-Motomu&theme=tokyonight&hide_border=true" alt="Streak Stats" width="95%" />
-</p>
-
----
-
-### 📬 Connect with Me
-
-<p align="center">
-  <a href="mailto:Phumipat561101@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://github.com/Kurono-Motomu">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+<div align="center">
+  <sub>Thanks for visiting.</sub>
+</div>
