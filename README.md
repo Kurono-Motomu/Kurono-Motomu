@@ -88,11 +88,11 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://www.youtube.com/watch?v=6bnaBnd4kyU">
-        <img src="https://i.ytimg.com/vi/6bnaBnd4kyU/maxresdefault.jpg" width="100%" alt="#あくあ色ぱれっと | Minato Aqua" />
+      <a href="https://www.youtube.com/watch?v=oxZeLM9rx7s">
+        <img src="https://i.ytimg.com/vi/oxZeLM9rx7s/maxresdefault.jpg" width="100%" alt="My Dearest | Otonose Kanade (cover)" />
       </a><br>
-      <a href="https://www.youtube.com/watch?v=6bnaBnd4kyU"><b>#あくあ色ぱれっと</b></a><br>
-      <sub>Minato Aqua · Hololive</sub>
+      <a href="https://www.youtube.com/watch?v=oxZeLM9rx7s"><b>「My Dearest」 (Cover)</b></a><br>
+      <sub>音乃瀬奏 (Otonose Kanade) · Hololive DEV_IS</sub>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://www.youtube.com/watch?v=0-EFML-ZJOg">
@@ -111,11 +111,11 @@
       <sub>星街すいせい (Hoshimachi Suisei) · Hololive</sub>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://www.youtube.com/watch?v=oxZeLM9rx7s">
-        <img src="https://i.ytimg.com/vi/oxZeLM9rx7s/maxresdefault.jpg" width="100%" alt="My Dearest | Otonose Kanade (cover)" />
+      <a href="https://www.youtube.com/watch?v=6bnaBnd4kyU">
+        <img src="https://i.ytimg.com/vi/6bnaBnd4kyU/maxresdefault.jpg" width="100%" alt="#あくあ色ぱれっと | Minato Aqua" />
       </a><br>
-      <a href="https://www.youtube.com/watch?v=oxZeLM9rx7s"><b>「My Dearest」 (Cover)</b></a><br>
-      <sub>音乃瀬奏 (Otonose Kanade) · Hololive DEV_IS</sub>
+      <a href="https://www.youtube.com/watch?v=6bnaBnd4kyU"><b>#あくあ色ぱれっと</b></a><br>
+      <sub>Minato Aqua · Hololive</sub>
     </td>
   </tr>
 </table>
