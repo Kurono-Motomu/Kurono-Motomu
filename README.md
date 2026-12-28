@@ -16,6 +16,10 @@
   <img src="https://komarev.com/ghpvc/?username=Kurono-Motomu&label=VIEWS&style=for-the-badge&color=18181B" alt="Profile views" />
 </div>
 
+<p align="center">
+  <img src="img/divider.svg" width="100%" alt="" />
+</p>
+
 ## About me
 
 ```zsh
@@ -33,6 +37,10 @@
              |   |   |                       Location:  Thailand
              |___|___|
 ```
+
+<p align="center">
+  <img src="img/divider.svg" width="100%" alt="" />
+</p>
 
 ## Projects
 
@@ -56,6 +64,10 @@
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <img src="img/divider.svg" width="100%" alt="" />
+</p>
 
 ## Stack
 
@@ -83,6 +95,10 @@
   </a>
 </p>
 
+<p align="center">
+  <img src="img/divider.svg" width="100%" alt="" />
+</p>
+
 ## On repeat
 
 <table>
@@ -91,6 +107,7 @@
       <a href="https://www.youtube.com/watch?v=oxZeLM9rx7s">
         <img src="https://i.ytimg.com/vi/oxZeLM9rx7s/maxresdefault.jpg" width="100%" alt="My Dearest | Otonose Kanade (cover)" />
       </a><br>
+      <code>TRACK 01</code><br>
       <a href="https://www.youtube.com/watch?v=oxZeLM9rx7s"><b>「My Dearest」 (Cover)</b></a><br>
       <sub>音乃瀬奏 (Otonose Kanade) · Hololive DEV_IS</sub>
     </td>
@@ -98,6 +115,7 @@
       <a href="https://www.youtube.com/watch?v=0-EFML-ZJOg">
         <img src="https://i.ytimg.com/vi/0-EFML-ZJOg/maxresdefault.jpg" width="100%" alt="Maria-n : Call my name, Again | NIKKE OST" />
       </a><br>
+      <code>TRACK 02</code><br>
       <a href="https://www.youtube.com/watch?v=0-EFML-ZJOg"><b>Maria-n : Call my name, Again</b></a><br>
       <sub>GODDESS OF VICTORY: NIKKE OST</sub>
     </td>
@@ -107,6 +125,7 @@
       <a href="https://www.youtube.com/watch?v=a51VH9BYzZA">
         <img src="https://i.ytimg.com/vi/a51VH9BYzZA/maxresdefault.jpg" width="100%" alt="Stellar Stellar | Hoshimachi Suisei" />
       </a><br>
+      <code>TRACK 03</code><br>
       <a href="https://www.youtube.com/watch?v=a51VH9BYzZA"><b>Stellar Stellar</b></a><br>
       <sub>星街すいせい (Hoshimachi Suisei) · Hololive</sub>
     </td>
@@ -114,11 +133,16 @@
       <a href="https://www.youtube.com/watch?v=6bnaBnd4kyU">
         <img src="https://i.ytimg.com/vi/6bnaBnd4kyU/maxresdefault.jpg" width="100%" alt="#あくあ色ぱれっと | Minato Aqua" />
       </a><br>
+      <code>TRACK 04</code><br>
       <a href="https://www.youtube.com/watch?v=6bnaBnd4kyU"><b>#あくあ色ぱれっと</b></a><br>
       <sub>Minato Aqua · Hololive</sub>
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <img src="img/divider.svg" width="100%" alt="" />
+</p>
 
 ## GitHub stats
 
@@ -142,5 +166,6 @@
 </p>
 
 <div align="center">
-  <sub>Thanks for visiting.</sub>
+  <br>
+  <img src="img/footer.svg" alt="SAVE COMPLETE · THANKS FOR VISITING" />
 </div>
