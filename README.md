@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="img/header.svg" alt="Kurono-Motomu" />
+  <img src="img/header.svg" width="100%" alt="Kurono-Motomu" />
   <br><br>
   <img src="img/MinatoAquaAndCat.gif" width="280" alt="Minato Aqua and Cat" />
   <p>
@@ -8,19 +8,19 @@
   </p>
 
   <a href="https://github.com/Kurono-Motomu">
-    <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GITHUB-0D0D0F?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="mailto:Phumipat561101@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-18181B?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://img.shields.io/badge/GMAIL-0D0D0F?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Kurono-Motomu&label=VIEWS&style=for-the-badge&color=18181B" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Kurono-Motomu&label=VIEWS&style=flat-square&color=18181B" alt="Profile views" />
 </div>
 
 <p align="center">
   <img src="img/divider.svg" width="100%" alt="" />
 </p>
 
-## About me
+### ▸ ABOUT ME
 
 ```zsh
 ┌─[motomu@wsl2-ubuntu] - [~]
@@ -42,25 +42,29 @@
   <img src="img/divider.svg" width="100%" alt="" />
 </p>
 
-## Projects
+### ▸ PROJECTS
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Kurono-Motomu/web-calculator"><b>web-calculator</b></a><br>
-      <sub>Kurono-Motomu · <a href="https://kurono-motomu.github.io/web-calculator/">Live Demo</a></sub><br><br>
+      <img src="img/icon-calc.svg" width="48" align="left" alt="" />
+      <code>01 // WEB</code><br>
+      <a href="https://github.com/Kurono-Motomu/web-calculator"><b>web-calculator</b></a> · <a href="https://kurono-motomu.github.io/web-calculator/"><sub>Live Demo ↗</sub></a>
+      <br clear="left"><br>
       A clean, responsive web calculator built with React and Vite, deployed directly on GitHub Pages.
       <br><br>
-      <img src="https://img.shields.io/github/stars/Kurono-Motomu/web-calculator?style=flat-square&color=18181B&labelColor=27272A&logo=github&label=stars" alt="GitHub stars" />
-      <img src="https://img.shields.io/github/languages/top/Kurono-Motomu/web-calculator?style=flat-square&color=18181B&labelColor=27272A" alt="Main language" />
+      <img src="https://img.shields.io/github/stars/Kurono-Motomu/web-calculator?style=flat-square&color=18181B&labelColor=0D0D0F&logo=github&label=stars" alt="GitHub stars" />
+      <img src="https://img.shields.io/github/languages/top/Kurono-Motomu/web-calculator?style=flat-square&color=18181B&labelColor=0D0D0F" alt="Main language" />
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Kurono-Motomu/parallel-lingo"><b>parallel-lingo</b></a><br>
-      <sub>Kurono-Motomu</sub><br><br>
+      <img src="img/icon-lingo.svg" width="48" align="left" alt="" />
+      <code>02 // AI TOOL</code><br>
+      <a href="https://github.com/Kurono-Motomu/parallel-lingo"><b>parallel-lingo</b></a>
+      <br clear="left"><br>
       AI Translator &amp; Language Learner desktop app built with Python, CustomTkinter, and Gemini API — supports translating text and screenshots across Thai, English, Japanese, and Chinese.
       <br><br>
-      <img src="https://img.shields.io/github/stars/Kurono-Motomu/parallel-lingo?style=flat-square&color=18181B&labelColor=27272A&logo=github&label=stars" alt="GitHub stars" />
-      <img src="https://img.shields.io/github/languages/top/Kurono-Motomu/parallel-lingo?style=flat-square&color=18181B&labelColor=27272A" alt="Main language" />
+      <img src="https://img.shields.io/github/stars/Kurono-Motomu/parallel-lingo?style=flat-square&color=18181B&labelColor=0D0D0F&logo=github&label=stars" alt="GitHub stars" />
+      <img src="https://img.shields.io/github/languages/top/Kurono-Motomu/parallel-lingo?style=flat-square&color=18181B&labelColor=0D0D0F" alt="Main language" />
     </td>
   </tr>
 </table>
@@ -69,37 +73,17 @@
   <img src="img/divider.svg" width="100%" alt="" />
 </p>
 
-## Stack
+### ▸ TECH STACK
 
-**Frontend & Languages**
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap&theme=dark" alt="HTML, CSS, JS, TS, React, Next.js, Tailwind, Bootstrap" />
-  </a>
-</p>
-
-**Backend, System & Other Languages**
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,php,python,cpp,cs,java,mysql&theme=dark" alt="Node.js, PHP, Python, C++, C#, Java, MySQL" />
-  </a>
-</p>
-
-**Tools & Design**
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,figma,ai,ps,matlab&theme=dark" alt="Git, GitHub, VS Code, Linux, Figma, Illustrator, Photoshop, MATLAB" />
-  </a>
+<p align="center">
+  <img src="img/stack.svg" width="100%" alt="Tech stack: HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind, Bootstrap, Node.js, PHP, Python, C++, C#, Java, MySQL, Git, GitHub, VS Code, Linux, Figma, Illustrator, Photoshop, MATLAB" />
 </p>
 
 <p align="center">
   <img src="img/divider.svg" width="100%" alt="" />
 </p>
 
-## On repeat
+### ▸ ON REPEAT
 
 <table>
   <tr>
@@ -144,7 +128,7 @@
   <img src="img/divider.svg" width="100%" alt="" />
 </p>
 
-## GitHub stats
+### ▸ GITHUB STATS
 
 <!-- Drawn by scripts/update_github_cards.py and published to the cards branch daily by .github/workflows/update-cards.yml -->
 <p align="center">

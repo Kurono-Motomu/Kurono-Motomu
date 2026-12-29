@@ -3,7 +3,7 @@
 
 Uses only the Python standard library and the GitHub GraphQL API.
 Outputs:
-  - github-profile.svg      (52-week pixel-stack activity chart + RPG stats & streaks)
+  - github-profile.svg      (52-week pixel-stack activity chart + RPG level, totals & streaks)
   - github-langs-repo.svg   (top 5 languages by public repository count, segmented EXP bars)
   - github-langs-bytes.svg  (top 5 languages by code size, segmented EXP bars)
 """
@@ -129,6 +129,11 @@ def render_pixel_icon(name: str, x: float, y: float, px: int = 2, color: str = W
     return "\n".join(rects)
 
 
+def rpg_level(total_contributions: int) -> int:
+    """Compute a fun 8-bit RPG level from 52-week contributions (LV.01 minimum)."""
+    return max(1, total_contributions // 10 + 1)
+
+
 def fetch_github_data(login: str, token: str, today: date) -> dict:
     """Query GitHub GraphQL API for 52 weeks of contributions and public repos."""
     start_dt = datetime.combine(today - timedelta(days=364), datetime.min.time(), tzinfo=timezone.utc)
@@ -217,9 +222,9 @@ def streaks(days: dict[str, int], today: date) -> tuple[int, int]:
 
 
 def month_labels(today: date, weeks: int = 52, min_gap: int = 4) -> list[tuple[int, str]]:
-    """Return (column_index, 'MON') where the 1st of a month falls in that week."""
+    """Return (column_index, 'MON') where the 1st of a month falls in that week, clamped from right edge."""
     labels: list[tuple[int, str]] = []
-    for c in range(weeks):
+    for c in range(weeks - 2):
         bucket_end = today - timedelta(days=7 * (weeks - 1 - c))
         for k in range(7):
             d = bucket_end - timedelta(days=k)
@@ -286,6 +291,7 @@ def render_profile_svg(login: str, days: dict[str, int], today: date) -> str:
     active_days = sum(1 for v in days.values() if v > 0)
     curr_streak, long_streak = streaks(days, today)
     peak = max(cols) if cols else 0
+    lv = rpg_level(total)
 
     # KPI row with tiny 8-bit icons
     kpis = [
@@ -358,7 +364,7 @@ def render_profile_svg(login: str, days: dict[str, int], today: date) -> str:
     footer_y = height - 16
     return "\n".join([
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="GitHub 8-bit activity for {escape(login)}">',
-        pixel_frame(width, height, "STATUS // KURONO-MOTOMU", f"@{login} · 52W", icon_name="star"),
+        pixel_frame(width, height, f"STATUS // {login.upper()}", f"LV.{lv:02d} · 52W", icon_name="star"),
         *kpi_pixels,
         *kpi_texts,
         *chart_pixels,
@@ -385,7 +391,7 @@ def render_langs_svg(title: str, subtitle: str, items: list[tuple[str, int]], mo
     else:
         start_y = 64
         row_step = 32
-        bar_x = 128
+        bar_x = 122
         segments = 14
         seg_w = 10
         seg_h = 10
@@ -397,8 +403,11 @@ def render_langs_svg(title: str, subtitle: str, items: list[tuple[str, int]], mo
             pct = (val / total) * 100
             filled = max(1, min(segments, round((val / total) * segments))) if val > 0 else 0
             shade = BAR_SHADES[min(idx, len(BAR_SHADES) - 1)]
-            display_lang = lang if len(lang) <= 12 else lang[:11] + "…"
-            right_txt = f"{val}r" if mode == "repo" else f"{pct:.1f}%"
+            display_lang = lang if len(lang) <= 11 else lang[:10] + "…"
+            if mode == "repo":
+                right_txt = f"{val} repo" + ("s" if val != 1 else "")
+            else:
+                right_txt = f"{pct:.1f}%"
 
             rows_text.append(
                 f'  <text x="20" y="{y + 4}" font-family="{FONT_MONO}" font-size="11.5" font-weight="700" fill="{TEXT}">{escape(display_lang)}</text>'

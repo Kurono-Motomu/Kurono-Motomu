@@ -39,6 +39,14 @@ class TestUpdateGithubCards(unittest.TestCase):
         self.assertEqual(cols[-1], 5)
         self.assertEqual(cols[-2], 4)
 
+    def test_rpg_level_minimum_and_scaling(self):
+        self.assertEqual(cards.rpg_level(0), 1)
+        self.assertEqual(cards.rpg_level(416), 42)
+
+    def test_month_labels_never_clip_right_edge(self):
+        labels = cards.month_labels(date(2026, 12, 1), weeks=52, min_gap=4)
+        self.assertTrue(all(col < 50 for col, _ in labels))
+
     def test_language_aggregations(self):
         repos = [
             {
@@ -65,8 +73,12 @@ class TestUpdateGithubCards(unittest.TestCase):
         days, repos = cards.mock_data(today)
 
         svg_profile = cards.render_profile_svg("Kurono-Motomu", days, today)
-        svg_repo = cards.render_langs_svg("TOP LANGUAGES", "BY REPO", cards.count_languages_by_repo(repos), mode="repo")
-        svg_bytes = cards.render_langs_svg("TOP LANGUAGES", "BY CODE", cards.count_languages_by_bytes(repos), mode="bytes")
+        svg_repo = cards.render_langs_svg("SKILLS // REPO", "BY REPO", cards.count_languages_by_repo(repos), mode="repo")
+        svg_bytes = cards.render_langs_svg("SKILLS // CODE", "BY CODE", cards.count_languages_by_bytes(repos), mode="bytes")
+
+        self.assertIn("LV.", svg_profile)
+        self.assertIn("2 repos", svg_repo)
+        self.assertIn("1 repo", svg_repo)
 
         for svg in (svg_profile, svg_repo, svg_bytes):
             root = ET.fromstring(svg)
